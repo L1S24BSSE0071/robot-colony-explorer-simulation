@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/L1S24BSSE0071/robot-colony-explorer-simulation/actions/workflows/ci.yml/badge.svg)](https://github.com/L1S24BSSE0071/robot-colony-explorer-simulation/actions/workflows/ci.yml)
 ![Java 8+](https://img.shields.io/badge/java-8%2B-orange)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 A Java Swing simulation of multiple robots exploring a grid world. Each robot moves randomly, avoids rocks, collects energy, and becomes inactive once its energy runs out. The project demonstrates object-oriented programming concepts, GUI handling with Java Swing, and file-based persistence.
 
@@ -70,3 +71,7 @@ On Windows, the same commands work in PowerShell or Command Prompt.
 ## About
 
 An object-oriented programming coursework project demonstrating encapsulation, modularity, GUI event handling, and file persistence in a small, readable codebase.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
